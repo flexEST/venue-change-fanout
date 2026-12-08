@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-05-14T10:45:00Z",
+  "revision": {"id":"r2","issuedAt":"2026-05-14T10:00:00Z","venue":"Studio B","startsAt":"2026-05-14T17:30:00Z"},
+  "rules": [
+    {"audience":"volunteers","channel":"radio-log","deadline":"2026-05-14T10:30:00Z","required":"acknowledged"},
+    {"audience":"attendees","channel":"email","deadline":"2026-05-14T10:40:00Z","required":"delivered"},
+    {"audience":"attendees","channel":"event-page","deadline":"2026-05-14T11:00:00Z","required":"delivered"},
+    {"audience":"facilities","channel":"staff-log","deadline":"2026-05-14T10:25:00Z","required":"acknowledged"}
+  ],
+  "messages": [
+    {"id":"attendee-email","audience":"attendees","channel":"email","revisionId":"r2","plannedAt":"2026-05-14T10:05:00Z","venue":"Studio B","startsAt":"2026-05-14T17:30:00Z"},
+    {"id":"volunteer-radio","audience":"volunteers","channel":"radio-log","revisionId":"r2","plannedAt":"2026-05-14T10:05:00Z","venue":"Studio B","startsAt":"2026-05-14T17:30:00Z"},
+    {"id":"facilities-request","audience":"facilities","channel":"staff-log","revisionId":"r2","plannedAt":"2026-05-14T10:06:00Z","venue":"Studio B","startsAt":"2026-05-14T17:30:00Z"},
+    {"id":"event-page","audience":"attendees","channel":"event-page","revisionId":"r2","plannedAt":"2026-05-14T10:05:00Z","venue":"Studio A","startsAt":"2026-05-14T17:30:00Z"}
+  ],
+  "receipts": [
+    {"id":"email-delivery","messageId":"attendee-email","stage":"delivered","at":"2026-05-14T10:10:00Z"},
+    {"id":"radio-delivery","messageId":"volunteer-radio","stage":"delivered","at":"2026-05-14T10:10:00Z"},
+    {"id":"event-page-published","messageId":"event-page","stage":"delivered","at":"2026-05-14T10:11:00Z"},
+    {"id":"facilities-ack","messageId":"facilities-request","stage":"acknowledged","at":"2026-05-14T10:35:00Z"}
+  ]
+}
